@@ -1,0 +1,8 @@
+torch
+evaluate
+transformers
+soundfile
+jiwer
+speechbrain
+ffmpeg-python
+hf_xet
